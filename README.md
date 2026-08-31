@@ -1,15 +1,15 @@
-🧠 Human-Inspired Wearable Robotic Arm
+## 🧠 Human-Inspired Wearable Robotic Arm
 
 Development of a multi-degree-of-freedom robotic arm prototype with ESP32-based wireless control and independent EEG/EMG signal acquisition.
 
 
 
-📌 Overview
+## 📌 Overview
 
 This project focuses on the development of a human-inspired, multi-degree-of-freedom robotic arm designed for assistive and human–robot interaction applications.
 
 The current prototype integrates:
-
+```
 🦾 CAD-designed robotic arm
 🖨️ 3D-printed ABS mechanical structure
 ⚙️ Seven-servo actuation system
@@ -18,10 +18,10 @@ The current prototype integrates:
 🔋 12V power distribution with voltage regulation
 🧠 EEG signal acquisition
 💪 EMG signal acquisition
-
+```
 The robotic arm and its actuation system were independently tested for controlled movement, while EEG and EMG signals were separately acquired and visualized using a BioAmp EXG setup.
 
-⚙️ Implemented Systems
+## ⚙️ Implemented Systems
 🦾 1. Robotic Arm Design
 
 The robotic arm was designed using Fusion 360 based on human-arm-inspired kinematics.
@@ -157,7 +157,8 @@ EMG Signal
   ▼
 Spike Recorder
 ```
-🛠️ Technologies & Tools
+## 🛠️ Technologies & Tools
+```
 Category	Technology
 Microcontroller	ESP32
 Programming	Arduino IDE
@@ -168,8 +169,9 @@ Bio-Signal Acquisition	BioAmp EXG
 Signal Visualization	Backyard Brains Spike Recorder
 Servo Control	PWM
 Power Regulation	LM2596 Buck Converter
+```
 
-🔬 Development Workflow
+## 🔬 Development Workflow
 Robotic Arm
 ```text
 Mechanical Design
@@ -202,7 +204,7 @@ Signal Visualization
 
 The project follows a modular development approach, with the mechanical, actuation, embedded-control, and bio-signal acquisition systems developed and validated independently.
 
-📊 Results
+## 📊 Results
 
 The current prototype successfully demonstrated:
 
@@ -222,7 +224,7 @@ The robotic arm demonstrated controlled movement including base rotation, arm mo
 
 
 
-📌 Current Scope
+## 📌 Current Scope
 
 The current project consists of two independently developed and validated systems.
 
