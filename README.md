@@ -39,7 +39,7 @@ Modular mechanical components
 
 <img width="250" height="350" alt="image" src="https://github.com/user-attachments/assets/e1e9e2b3-e407-4e96-bc96-59f151ed1d04" />
 <img width="250" height="350" alt="image" src="https://github.com/user-attachments/assets/8e9143e5-7cfb-4d10-a3be-e66e4da97672" />
-<img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/b15c7a75-41ca-491b-8b63-6f6771d70d13" />
+<img width="450" height="350" alt="image" src="https://github.com/user-attachments/assets/b15c7a75-41ca-491b-8b63-6f6771d70d13" />
 
 
 
